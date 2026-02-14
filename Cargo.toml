@@ -1,0 +1,10 @@
+[package]
+name = "rust_iced"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+iced = "0.14.0"
+anyhow = "1.0.101"
+log = "0.4.29"
+env_logger = "0.11.9"
